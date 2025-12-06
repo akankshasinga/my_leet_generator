@@ -1,0 +1,82 @@
+# ============================
+# Python & Virtual Environment
+# ============================
+venv/
+.env
+*.pyc
+*.pyo
+__pycache__/
+*.pyd
+*.pdb
+*.swp
+
+# ============================
+# Streamlit Cache
+# ============================
+.streamlit/
+**/.streamlit/
+logs/
+cache/
+tmp/
+
+# ============================
+# FastAPI / Uvicorn
+# ============================
+*.log
+*.pid
+
+# ============================
+# Local Databases / Vector Stores
+# ============================
+vectorstore/
+chromadb/
+chroma/
+*.sqlite
+*.db
+*.pickle
+*.pkl
+
+# ============================
+# DO NOT PUSH PRIVATE LEETCODE SOLUTIONS
+# ============================
+leetcode_solutions/
+
+# ============================
+# Uploaded Files (Images/PDFs)
+# ============================
+uploads/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# ============================
+# IDE / Editor Files
+# ============================
+.vscode/
+.idea/
+*.code-workspace
+
+# ============================
+# Operating System Files
+# ============================
+.DS_Store
+Thumbs.db
+
+# ============================
+# Ollama Cache / State
+# ============================
+ollama/
+
+# ============================
+# Build / Distribution
+# ============================
+dist/
+build/
+*.egg-info/
+
+# ============================
+# Misc
+# ============================
+*.bak
+*.tmp
